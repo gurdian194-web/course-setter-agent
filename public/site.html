@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Northline Markets Academy</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Fictional trading education academy. Chat with the enrollment assistant. No profits are promised." />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@380;450;560&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-[#f3efe6] text-[#14202b]">
+  <header class="mx-auto flex max-w-5xl items-center justify-between px-5 py-6">
+    <div>
+      <p class="text-xs uppercase tracking-[0.2em] text-[#8a7040]">Miami · trading education</p>
+      <h1 class="font-display text-3xl">Northline Markets Academy</h1>
+    </div>
+    <a href="/" class="rounded-full border border-[#e2d8c6] px-4 py-2 text-sm">Open the desk</a>
+  </header>
+
+  <main class="mx-auto grid max-w-5xl gap-8 px-5 pb-36 md:grid-cols-[1.2fr_0.8fr]">
+    <section>
+      <h2 class="font-display text-5xl leading-tight">A structured classroom for people who want a process, not a promise.</h2>
+      <p class="mt-4 max-w-xl text-lg text-[#4d5b63]">The assistant replies in English or Spanish, qualifies experience, time, and education budget, and books a closer when the lead is ready. It never quotes expected earnings.</p>
+      <div class="mt-8 grid gap-3 sm:grid-cols-3">
+        <div class="rounded-2xl bg-white p-4"><p class="font-display text-2xl">EN / ES</p><p class="text-sm text-[#5d6b73]">Bilingual setter</p></div>
+        <div class="rounded-2xl bg-white p-4"><p class="font-display text-2xl">2 closers</p><p class="text-sm text-[#5d6b73]">No double booking</p></div>
+        <div class="rounded-2xl bg-white p-4"><p class="font-display text-2xl">Risk first</p><p class="text-sm text-[#5d6b73]">Guardrail on every reply</p></div>
+      </div>
+      <p class="mt-6 max-w-xl text-sm text-[#5d6b73]">Risk disclaimer: trading involves substantial risk of loss. Education does not guarantee profits, income, or results. This is not financial advice.</p>
+    </section>
+
+    <form id="lead-form" class="rounded-3xl bg-white p-6">
+      <h3 class="font-display text-2xl">Request a conversation</h3>
+      <label class="mt-4 block text-sm">Name<input name="name" required class="mt-1 w-full rounded-xl border border-[#e2d8c6] px-3 py-2" /></label>
+      <label class="mt-3 block text-sm">Email<input name="email" type="email" required class="mt-1 w-full rounded-xl border border-[#e2d8c6] px-3 py-2" /></label>
+      <label class="mt-3 block text-sm">Message<textarea name="message" rows="3" class="mt-1 w-full rounded-xl border border-[#e2d8c6] px-3 py-2" placeholder="I want to learn a trading process."></textarea></label>
+      <button class="mt-4 w-full rounded-xl bg-[#0e2a3a] px-4 py-3 text-white">Send to the setter</button>
+      <p id="form-status" class="mt-3 text-sm text-[#0e2a3a]"></p>
+    </form>
+  </main>
+
+  <div id="chat" class="fixed bottom-4 right-4 z-10 w-[min(100%-2rem,24rem)] rounded-3xl border border-[#e2d8c6] bg-white shadow-none">
+    <div class="flex items-center justify-between rounded-t-3xl bg-[#0e2a3a] px-4 py-3 text-white">
+      <p class="text-sm">Enrollment chat</p>
+      <span class="text-xs text-[#d7c08a]">EN / ES</span>
+    </div>
+    <div id="chat-log" class="h-64 space-y-2 overflow-y-auto px-4 py-3 text-sm"></div>
+    <form id="chat-form" class="flex gap-2 border-t border-[#e2d8c6] p-3">
+      <input id="chat-input" class="min-w-0 flex-1 rounded-xl border border-[#e2d8c6] px-3 py-2 text-sm" placeholder="Ask in English or Spanish" />
+      <button class="rounded-xl bg-[#b0893e] px-3 py-2 text-sm text-white">Send</button>
+    </form>
+  </div>
+
+  <script src="/site.js"></script>
+</body>
+</html>

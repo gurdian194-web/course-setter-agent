@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Northline student support</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@380;450;560&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-[#f3efe6] text-[#14202b]">
+  <main class="mx-auto max-w-2xl px-5 py-10">
+    <p class="text-xs uppercase tracking-[0.2em] text-[#8a7040]">Enrolled students</p>
+    <h1 class="font-display mt-2 text-4xl">Student support</h1>
+    <p class="mt-3 text-[#4d5b63]">Ask about platform access, class schedule, community, or the refund policy. Unknown questions escalate to a person.</p>
+    <div id="support-log" class="mt-6 min-h-64 space-y-3 rounded-3xl bg-white p-5"></div>
+    <form id="support-form" class="mt-4 flex gap-2">
+      <input id="support-input" class="min-w-0 flex-1 rounded-xl border border-[#e2d8c6] px-3 py-2" placeholder="How do I log in? / ¿Cómo entro a la plataforma?" />
+      <button class="rounded-xl bg-[#0e2a3a] px-4 py-2 text-white">Send</button>
+    </form>
+    <p class="mt-6 text-sm"><a class="underline" href="/">Back to the desk</a></p>
+  </main>
+  <script src="/support.js"></script>
+</body>
+</html>

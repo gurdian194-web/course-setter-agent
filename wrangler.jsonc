@@ -1,0 +1,33 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "course-setter-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-31",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "traces": { "enabled": true }
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "SETTER", "class_name": "SetterStore" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SetterStore"] }],
+  "triggers": {
+    "crons": ["0 * * * *"]
+  },
+  "vars": {
+    "APP_NAME": "Northline Markets Academy",
+    "DEMO_MODE": "true",
+    "STORAGE": "durable-object",
+    "LLM_MODEL": "@cf/meta/llama-3.1-8b-instruct-fast"
+  }
+}
