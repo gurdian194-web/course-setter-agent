@@ -3,7 +3,7 @@ let leadId = null;
 
 function addBubble(role, text) {
   const item = document.createElement("p");
-  item.className = role === "assistant" ? "rounded-2xl bg-[#f3efe6] px-3 py-2" : "rounded-2xl border border-[#e2d8c6] px-3 py-2";
+  item.className = role === "assistant" ? "bubble assistant" : "bubble user";
   item.textContent = text;
   log.appendChild(item);
 }
