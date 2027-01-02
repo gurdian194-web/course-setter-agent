@@ -2,62 +2,71 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Northline Markets · Setter desk</title>
+  <meta name="description" content="Enrollment desk for Northline Markets Academy: bilingual qualification, closer booking and a funnel dashboard." />
+  <meta name="theme-color" content="#f2f5fa" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@380;450;560;650&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
-<body class="min-h-screen overflow-x-hidden">
-  <div class="mx-auto flex min-h-screen w-full max-w-[1440px]">
-    <aside class="hidden w-64 shrink-0 border-r border-[#e2d8c6] bg-[#0e2a3a] px-5 py-6 text-[#f3efe6] md:flex md:flex-col">
-      <p class="text-xs uppercase tracking-[0.22em] text-[#d7c08a]">Portfolio demo</p>
-      <h1 class="font-display mt-2 text-3xl leading-none">Northline</h1>
-      <p class="mt-3 text-sm text-[#d5ddd8]">Appointment setter for a fictional trading academy.</p>
-      <nav class="mt-8 space-y-1 text-sm">
-        <button data-view="dashboard" class="nav-btn w-full rounded-xl px-3 py-2 text-left">Funnel</button>
-        <button data-view="leads" class="nav-btn w-full rounded-xl px-3 py-2 text-left">Leads</button>
-        <button data-view="calendar" class="nav-btn w-full rounded-xl px-3 py-2 text-left">Closer calendar</button>
-        <button data-view="outbox" class="nav-btn w-full rounded-xl px-3 py-2 text-left">Outbox</button>
-        <button data-view="inbound" class="nav-btn w-full rounded-xl px-3 py-2 text-left">Instagram / form</button>
-        <a href="/site.html" class="block rounded-xl px-3 py-2 text-[#d7c08a]">Academy site</a>
-        <a href="/support.html" class="block rounded-xl px-3 py-2 text-[#d7c08a]">Student support</a>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="shell">
+    <aside class="rail" aria-label="Setter desk">
+      <div class="brand"><svg class="logo" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0a1633"/><rect class="f1" x="7" y="9" width="20" height="4" rx="2" fill="#4f6bff"/><rect class="f2" x="10.5" y="15" width="13" height="4" rx="2" fill="#38a9ef"/><rect class="f3" x="14" y="21" width="6" height="4" rx="2" fill="#2ee6d6"/></svg><div><p class="name">Northline</p><p class="sub">Setter desk · Miami</p></div></div>
+      <nav aria-label="Sections" style="display:grid;gap:2px">
+        <button data-view="dashboard" class="nav-btn"><span data-icon="funnel"></span>Funnel</button>
+        <button data-view="leads" class="nav-btn"><span data-icon="users"></span>Leads</button>
+        <button data-view="calendar" class="nav-btn"><span data-icon="calendar"></span>Closer calendar</button>
+        <button data-view="outbox" class="nav-btn"><span data-icon="mail"></span>Outbox</button>
+        <button data-view="inbound" class="nav-btn"><span data-icon="inbox"></span>Instagram / form</button>
+        <p class="nav-group">Public pages</p>
+        <a href="/site.html" class="nav-btn"><span data-icon="globe"></span>Academy site<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 16 8M10 8h6v6"/></svg></a>
+        <a href="/support.html" class="nav-btn"><span data-icon="help"></span>Student support<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 16 8M10 8h6v6"/></svg></a>
       </nav>
-      <div class="mt-auto space-y-2 pt-8 text-sm">
-        <button id="run-jobs" class="w-full rounded-xl bg-[#b0893e] px-3 py-2 text-white">Run reminders & nurture</button>
-        <button id="reset-demo" class="w-full rounded-xl border border-[#6d8490] px-3 py-2">Reset sample data</button>
+      <div class="rail-foot">
+        <p class="risk-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5 3.5 19h17z"/><path d="M12 10v4M12 16.5v.01"/></svg><span>The setter never quotes earnings. Every reply passes a risk guardrail.</span></p>
+        <button id="run-jobs" class="btn btn-ink btn-block" type="button"><span data-icon="bolt"></span>Run reminders &amp; nurture</button>
+        <button id="reset-demo" class="btn btn-quiet btn-block btn-sm" type="button"><span data-icon="reset"></span>Reset sample data</button>
       </div>
     </aside>
-
-    <main class="min-w-0 flex-1 px-4 py-5 md:px-8">
-      <header class="mb-4 flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <p class="text-xs uppercase tracking-[0.18em] text-[#8a7040]">Enrollment desk</p>
-          <h2 id="view-title" class="font-display text-4xl">Funnel</h2>
+    <div>
+      <header class="mobile-top">
+        <div class="brand" style="padding:0"><svg class="logo" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0a1633"/><rect class="f1" x="7" y="9" width="20" height="4" rx="2" fill="#4f6bff"/><rect class="f2" x="10.5" y="15" width="13" height="4" rx="2" fill="#38a9ef"/><rect class="f3" x="14" y="21" width="6" height="4" rx="2" fill="#2ee6d6"/></svg><div><p class="name">Northline</p><p class="sub">Setter desk</p></div></div>
+        <div style="display:flex;gap:6px">
+          <button id="reset-demo-mobile" class="btn btn-quiet btn-sm btn-icon" type="button" aria-label="Reset sample data"><span data-icon="reset"></span></button>
+          <button id="run-jobs-mobile" class="btn btn-ink btn-sm" type="button"><span data-icon="bolt"></span>Run jobs</button>
         </div>
-        <p id="status" class="text-sm text-[#5d6b73]">Loading academy desk…</p>
       </header>
-
-      <div class="mb-4 flex flex-wrap gap-2 md:hidden">
-        <button data-view="dashboard" class="nav-btn rounded-full border border-[#e2d8c6] px-3 py-1 text-sm">Funnel</button>
-        <button data-view="leads" class="nav-btn rounded-full border border-[#e2d8c6] px-3 py-1 text-sm">Leads</button>
-        <button data-view="calendar" class="nav-btn rounded-full border border-[#e2d8c6] px-3 py-1 text-sm">Calendar</button>
-        <button data-view="outbox" class="nav-btn rounded-full border border-[#e2d8c6] px-3 py-1 text-sm">Outbox</button>
-        <button data-view="inbound" class="nav-btn rounded-full border border-[#e2d8c6] px-3 py-1 text-sm">Inbound</button>
-        <a href="/site.html" class="rounded-full border border-[#e2d8c6] px-3 py-1 text-sm">Site</a>
-        <button id="run-jobs-mobile" class="rounded-full bg-[#b0893e] px-3 py-1 text-sm text-white">Run jobs</button>
-        <button id="reset-demo-mobile" class="rounded-full border border-[#e2d8c6] px-3 py-1 text-sm">Reset</button>
-      </div>
-
-      <section id="metrics" class="mb-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-6"></section>
-      <section id="view"></section>
-    </main>
+      <main class="main">
+        <div class="topline">
+          <p class="label">Enrollment desk · <span id="view-title">Funnel</span></p>
+          <p class="status" role="status" aria-live="polite"><span class="live" aria-hidden="true"></span><span id="status">Loading academy desk…</span></p>
+        </div>
+        <section id="metrics" hidden></section>
+        <section id="view" tabindex="-1">
+          <div class="sk" style="width:140px;height:14px"></div>
+          <div class="sk" style="width:min(420px,80%);height:46px;margin-top:12px"></div>
+          <div class="sk" style="width:100%;height:360px;margin-top:24px"></div>
+        </section>
+      </main>
+    </div>
   </div>
-
-  <div id="drawer" class="fixed inset-y-0 right-0 z-20 hidden w-full max-w-xl overflow-y-auto border-l border-[#e2d8c6] bg-[#fffdf8] p-6"></div>
+  <nav class="tabbar" aria-label="Sections">
+    <button data-view="dashboard"><span data-icon="funnel"></span>Funnel</button>
+    <button data-view="leads"><span data-icon="users"></span>Leads</button>
+    <button data-view="calendar"><span data-icon="calendar"></span>Calendar</button>
+    <button data-view="outbox"><span data-icon="mail"></span>Outbox</button>
+    <button data-view="inbound"><span data-icon="inbox"></span>Inbound</button>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title"></aside>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
   <script src="/app.js"></script>
 </body>
 </html>
